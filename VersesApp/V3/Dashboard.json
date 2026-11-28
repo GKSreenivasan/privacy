@@ -130,7 +130,7 @@
     {
       "title": "ஹனுமான் சாலீஸா",
       "author": "ஹனுமான் சாலீஸா",
-      "bgColor": "#FFe05504",
+      "bgColor": "#FFC2410C",
       "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Hanuman.jpeg",
       "filePath": "Hanuman_Chalisa.txt",
       "navKey": "SongLyrics",
@@ -166,7 +166,7 @@
     {
       "title": "சித்தர்கள்\nபோற்றித்\nதொகுப்பு",
       "author": "ரெங்கராஜ தேசிக சுவாமிகள்",
-      "bgColor": "#FFA0522D",
+      "bgColor": "#FF1F5F73",
       "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Sidha.jpeg",
       "filePath": "SithargalPotri.txt",
       "navKey": "SongLyrics",
@@ -192,9 +192,9 @@
     {
       "title": "நவகிரக\nதமிழ்\nமந்திரங்கள்",
       "author": "",
-      "bgColor": "#FFB76E79",
-      "filePath": "Nava_Graha_Tamil_Mantra.txt",
-      "navKey": "SongLyrics",
+      "bgColor": "#FF9E4A5A",
+      "filePath": "Nava_Graha_Tamil_Mantra.json",
+      "navKey": "2PartContent",
       "audio": ""
     }
   ]
