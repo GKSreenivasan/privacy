@@ -19,7 +19,6 @@
       "navKey": "2PartContent",
       "audio": "https://koneswaram.com/upload/music/mp3s/2/Kantha_Sasdi_Kavasam.mp3"
     },
-
     {
       "title": "ஆதித்ய ஹ்ருதயம்",
       "author": "அகத்தியர்",
@@ -38,7 +37,6 @@
       "navKey": "SongCollections",
       "audio": ""
     },
-
     {
       "title": "கோளறு\nதிருப்பதிகம்",
       "author": "திருஞானசம்பந்தர்",
@@ -54,8 +52,7 @@
       "filePath": "Kandhar_Anubudhi.json",
       "navKey": "SongContent",
       "audio": ""
-    }
-    ,
+    },
     {
       "title": "அபிராமி\nஅந்தாதி",
       "author": "அபிராமி பட்டர்",
