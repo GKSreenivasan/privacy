@@ -30,14 +30,15 @@
       "audio": ""
     },
     {
-      "title": "ஸ்ரீ ஐயப்ப\nபஞ்சரத்னம்",
-      "author": "அகத்திய முனிவர்",
+      "title": "பகவத் கீதை",
+      "author": "ஸ்ரீ கிருஷ்ணர்",
       "bgColor": "#FF5A3A7A",
-      "filePath": "Ayyappa_Pancha_Rathna_Mala.txt",
-      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Ayyappa.jpeg",
-      "navKey": "SongLyrics",
+      "filePath": "BhagavadGita/Chapter_Collections.json",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/BhagavadGita.jpeg",
+      "navKey": "SongCollections",
       "audio": ""
     },
+
     {
       "title": "கோளறு\nதிருப்பதிகம்",
       "author": "திருஞானசம்பந்தர்",
@@ -77,6 +78,15 @@
       "bgColor": "#FF2E6B2E",
       "filePath": "Tirupugazh_Collections.json",
       "navKey": "SongCollections",
+      "audio": ""
+    },
+    {
+      "title": "ஸ்ரீ ஐயப்ப\nபஞ்சரத்னம்",
+      "author": "அகத்திய முனிவர்",
+      "bgColor": "#FF5A3A7A",
+      "filePath": "Ayyappa_Pancha_Rathna_Mala.txt",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Ayyappa.jpeg",
+      "navKey": "SongLyrics",
       "audio": ""
     },
     {

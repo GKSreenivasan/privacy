@@ -1,0 +1,126 @@
+{
+  "title": "பகவத் கீதை",
+  "description": "பகவத் கீதை மகாபாரதத்தில் கிருஷ்ணருக்கும் அர்ஜுனனுக்கும் இடையே நடைபெற்ற உரையாடலாகும்; இது 18 அத்தியாயங்களையும் 700 செய்யுட்களையும் கொண்டது. கடமையைப் பற்றின்றிச் செய்வது, ஆத்மாவின் நித்தியத் தன்மை, மற்றும் இறைவனை அடையும் வழிகளே இதன் மையத் தத்துவங்களாகும்.\n\n108 முக்கியமான ஸ்லோகங்கள்",
+  "collections": [
+    {
+      "title": "அத்தியாயம் 1",
+      "subTitle": "1",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter1.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 2",
+      "subTitle": "2",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter2.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 3",
+      "subTitle": "3",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter3.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 4",
+      "subTitle": "4",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter4.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 5",
+      "subTitle": "5",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter5.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 6",
+      "subTitle": "6",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter6.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 7",
+      "subTitle": "7",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter7.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 8",
+      "subTitle": "8",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter8.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 9",
+      "subTitle": "9",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter9.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 10",
+      "subTitle": "10",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter10.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 11",
+      "subTitle": "10",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter11.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 12",
+      "subTitle": "10",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter12.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 14",
+      "subTitle": "10",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter14.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 15",
+      "subTitle": "10",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter15.json",
+      "navKey": "2PartContent"
+    },
+    {
+      "title": "அத்தியாயம் 18",
+      "subTitle": "10",
+      "image": "",
+      "audio": "",
+      "filePath": "BhagavadGita/Chapter18.json",
+      "navKey": "2PartContent"
+    }
+  ]
+}
