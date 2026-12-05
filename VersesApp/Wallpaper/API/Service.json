@@ -1,0 +1,38 @@
+{
+  "title": "Wallpaper",
+  "categories": [
+    "All",
+    "கணபதி",
+    "முருகப்பெருமான்",
+    "பகளாமுகி",
+    "ஸ்ரீ வராஹி",
+    "ஸ்ரீ துர்க்கை"
+  ],
+  "wallpapers": [
+    {
+      "name": "கணபதி",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Ganesha.jpeg",
+      "category": "கணபதி"
+    },
+    {
+      "name": "முருகப்பெருமான்",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Vel.jpeg",
+      "category": "முருகப்பெருமான்"
+    },
+    {
+      "name": "பகளாமுகி",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Bagalamukhi.jpeg",
+      "category": "பகளாமுகி"
+    },
+    {
+      "name": "ஸ்ரீ வராஹி",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Varahi.jpeg",
+      "category": "ஸ்ரீ வராஹி"
+    },
+    {
+      "name": "ஸ்ரீ துர்க்கை",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Durga.jpeg",
+      "category": "ஸ்ரீ துர்க்கை"
+    }
+  ]
+}
