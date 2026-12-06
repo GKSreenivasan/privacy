@@ -206,5 +206,11 @@
       "navKey": "2PartContent",
       "audio": ""
     }
+    ,{
+      "title": "மந்திரங்கள்",
+      "bgColor": "#FF9E4A5A",
+      "filePath": "ListOfMantra.json",
+      "navKey": "MantraContent"
+    }
   ]
 }
