@@ -1,0 +1,222 @@
+{
+  "title": "நலம் தரும் பதிகங்கள்",
+  "description": "Dashboard Content",
+  "collections": [
+    {
+      "title": "விநாயகர்\nஅகவல்",
+      "author": "ஔவையார்",
+      "bgColor": "#FFE0A100",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Ganesha.png",
+      "filePath": "Vinayagar_Agaval.txt",
+      "navKey": "SongLyrics",
+      "audio": "https://gksreenivasan.github.io/privacy/VersesApp/Audio/Vinayagar-Agaval.mp3"
+    },
+    {
+      "title": "கந்த சஷ்டி கவசம்",
+      "author": "ஸ்ரீ தேவராய சுவாமிகள்",
+      "bgColor": "#FF9C2A1A",
+      "filePath": "Kanda_Sasti.json",
+      "navKey": "2PartContent",
+      "audio": "https://koneswaram.com/upload/music/mp3s/2/Kantha_Sasdi_Kavasam.mp3"
+    },
+    {
+      "title": "ஆதித்ய ஹ்ருதயம்",
+      "author": "அகத்தியர்",
+      "bgColor": "#FFC2410C",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Sun.jpeg",
+      "filePath": "Aditya_Hridayam.txt",
+      "navKey": "SongLyrics",
+      "audio": ""
+    },
+    {
+      "title": "பகவத் கீதை",
+      "author": "ஸ்ரீ கிருஷ்ணர்",
+      "bgColor": "#FF5A3A7A",
+      "filePath": "BhagavadGita/Chapter_Collections.json",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/BhagavadGita.jpeg",
+      "navKey": "SongCollections",
+      "audio": ""
+    },
+    {
+      "title": "கோளறு\nதிருப்பதிகம்",
+      "author": "திருஞானசம்பந்தர்",
+      "bgColor": "#FF6B3A2E",
+      "filePath": "Kolaru_Pathigam.txt",
+      "navKey": "SongLyrics",
+      "audio": "https://shaivamfiles.fra1.cdn.digitaloceanspaces.com/gallery/audio/thiruthani-swaminathan/nalamiku-padhikangal/tis-tns-np-15-veyurutholi.mp3"
+    },
+    {
+      "title": "கந்தர்\nஅநுபூதி",
+      "author": "அருணகிரிநாதர்",
+      "bgColor": "#FF2E6B2E",
+      "filePath": "Kandhar_Anubudhi.json",
+      "navKey": "SongContent",
+      "audio": ""
+    },
+    {
+      "title": "அபிராமி\nஅந்தாதி",
+      "author": "அபிராமி பட்டர்",
+      "bgColor": "#FF7A2E5B",
+      "filePath": "Abirami_Antati.json",
+      "navKey": "SongContent",
+      "audio": ""
+    },
+    {
+      "title": "குமாரஸ்த்தவம்",
+      "author": "ஸ்ரீமத் பாம்பன் குமரகுருதாச சுவாமிகள்",
+      "bgColor": "#FF1F4E79",
+      "filePath": "Kumarasthuvam.json",
+      "navKey": "Archanai",
+      "audio": ""
+    },
+    {
+      "title": "திருப்புகழ்",
+      "author": "அருணகிரிநாதர்",
+      "bgColor": "#FF2E6B2E",
+      "filePath": "Tirupugazh_Collections.json",
+      "navKey": "SongCollections",
+      "audio": ""
+    },
+    {
+      "title": "ஸ்ரீ ஐயப்ப\nபஞ்சரத்னம்",
+      "author": "அகத்திய முனிவர்",
+      "bgColor": "#FF5A3A7A",
+      "filePath": "Ayyappa_Pancha_Rathna_Mala.txt",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Ayyappa.jpeg",
+      "navKey": "SongLyrics",
+      "audio": "https://gksreenivasan.github.io/privacy/VersesApp/Audio/Sri-Ayyappa-Pancharatnam.mp3"
+    },
+    {
+      "title": "லலிதா நவரத்தின மாலை",
+      "author": "ஸ்ரீ அகத்தியர்",
+      "bgColor": "#FF8A2A5E",
+      "filePath": "Lalitha_Navaratna_Maalai.json",
+      "navKey": "2PartContent",
+      "audio": ""
+    },
+    {
+      "title": "ஸ்ரீ வாராஹி\nமாலை",
+      "author": "வீரை கவிராச பண்டிதர்",
+      "bgColor": "#FF8A5A12",
+      "filePath": "Varahi_Malai.json",
+      "navKey": "2PartContent",
+      "audio": ""
+    },
+    {
+      "title": "ஸ்ரீ சரபேஸ்வரர்\n108 போற்றி",
+      "author": "ஸ்ரீ சரபேஸ்வரர்",
+      "bgColor": "#FF2E6B2E",
+      "filePath": "Sarabeswarar_Potri.json",
+      "navKey": "Archanai",
+      "audio": ""
+    },
+    {
+      "title": "அற்புதம்\nசெய்யும்\nபதிகங்கள்",
+      "author": "பதிகங்கள்",
+      "bgColor": "#FF5A3A7A",
+      "filePath": "Useful_Collections.json",
+      "navKey": "SongCollections",
+      "audio": ""
+    },
+    {
+      "title": "காலபைரவ\nஅஷ்டகம்",
+      "author": "ஆதிசங்கரர்",
+      "bgColor": "#FF9C2A1A",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Kala_Bhairavar_Ashtakam.jpg",
+      "filePath": "Kala_Bhairava_Ashtakam.txt",
+      "navKey": "SongLyrics",
+      "audio": "https://shaivamfiles.fra1.cdn.digitaloceanspaces.com/gallery/audio/sanskrit/subhalakshmi-k/ssk-sto-subk-shiva-stotram-09-kalabhairava-ashtakam.mp3"
+    },
+    {
+      "title": "வேல் மாறல்",
+      "author": "வள்ளிமலை ஸ்ரீ சச்சிதானந்த சுவாமிகள்",
+      "bgColor": "#FF2E6B2E",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Vel.jpeg",
+      "filePath": "Vel_Maral.txt",
+      "navKey": "SongLyrics",
+      "audio": ""
+    },
+    {
+      "title": "ஹனுமான் சாலீஸா",
+      "author": "ஹனுமான் சாலீஸா",
+      "bgColor": "#FFC2410C",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Hanuman.jpeg",
+      "filePath": "Hanuman_Chalisa.txt",
+      "navKey": "SongLyrics",
+      "audio": ""
+    },
+    {
+      "title": "திருப்பாவை",
+      "author": "ஆண்டாள்",
+      "bgColor": "#FF5A3A7A",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Andal.jpeg",
+      "filePath": "Tiruppavai.txt",
+      "navKey": "SongLyrics",
+      "audio": "https://valmikiramayanam.in/wordpress/wp-content/uploads/2018/12/thiruppavai.mp3"
+    },
+    {
+      "title": "சகலகலாவல்லி\nமாலை",
+      "author": "குமரகுருபரர்",
+      "bgColor": "#FF9C2A1A",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Saraswati.jpeg",
+      "filePath": "Sakalakalavalli_Maalai.txt",
+      "navKey": "SongLyrics",
+      "audio": ""
+    },
+    {
+      "title": "ஸ்ரீ சண்முக\nகவசம்",
+      "author": "ஸ்ரீமத் பாம்பன் குமரகுருதாச சுவாமிகள்",
+      "bgColor": "#FF2E6B2E",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Thiruchendur.jpeg",
+      "filePath": "Sanmuga_Kavasam.txt",
+      "navKey": "SongLyrics",
+      "audio": "https://gksreenivasan.github.io/privacy/VersesApp/Audio/Shanmuga-Kavasam.mp3"
+    },
+    {
+      "title": "சித்தர்கள்\nபோற்றித்\nதொகுப்பு",
+      "author": "ரெங்கராஜ தேசிக சுவாமிகள்",
+      "bgColor": "#FF1F5F73",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Sidha.jpeg",
+      "filePath": "SithargalPotri.txt",
+      "navKey": "SongLyrics",
+      "audio": ""
+    },
+    {
+      "title": "திருமகள் துதி",
+      "author": "அகத்தியர்",
+      "bgColor": "#FF8A5A12",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/Sidha.jpeg",
+      "filePath": "LaxhmiStothiram.txt",
+      "navKey": "SongLyrics",
+      "audio": ""
+    },
+    {
+      "title": "திருநீற்றுப்\nபதிகம்",
+      "author": "திருஞானசம்பந்தர்",
+      "bgColor": "#FF5A3A7A",
+      "filePath": "Mandiramavathu_Neer.txt",
+      "navKey": "SongLyrics",
+      "audio": "https://shaivamfiles.fra1.cdn.digitaloceanspaces.com/gallery/audio/satguru/sam-thkkappu-muzhuvathum/tis-sat-sam-thkkappu-muzhu-part-2-266-2-66-mandhira-mavadhu.mp3"
+    },
+    {
+      "title": "நவகிரக\nதமிழ்\nமந்திரங்கள்",
+      "author": "",
+      "bgColor": "#FF9E4A5A",
+      "filePath": "Nava_Graha_Tamil_Mantra.json",
+      "navKey": "2PartContent",
+      "audio": ""
+    },
+    {
+      "title": "மந்திரங்கள்",
+      "bgColor": "#FFE0A100",
+      "filePath": "ListOfMantra.json",
+      "navKey": "MantraContent"
+    },
+    {
+      "title": "வால்பேப்பர்",
+      "bgColor": "#FF9C2A1A",
+      "filePath": "Service.json",
+      "navKey": "WallpaperCollections"
+    }
+  ]
+}
