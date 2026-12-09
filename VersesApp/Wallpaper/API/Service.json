@@ -4,11 +4,18 @@
     "எல்லாம்",
     "கணபதி",
     "முருகப்பெருமான்",
+    "ஐயப்பன்",
+    "சிவன்",
     "லட்சுமி",
     "சரஸ்வதி",
+    "பாலாம்பிகை",
     "பகளாமுகி",
     "ஸ்ரீ வராஹி",
-    "ஸ்ரீ துர்க்கை"
+    "ஸ்ரீ துர்க்கை",
+    "விசாலாட்சி",
+    "மீனாட்சி",
+    "காமாட்சி",
+    "ஆஞ்சநேயர்"
   ],
   "wallpapers": [
     {
@@ -45,6 +52,47 @@
       "name": "ஸ்ரீ துர்க்கை",
       "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Durga.jpeg",
       "category": "ஸ்ரீ துர்க்கை"
+    },
+
+    {
+      "name": "ஐயப்பன்",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Ayyappa.jpeg",
+      "category": "ஐயப்பன்"
+    },
+    {
+      "name": "பாலாம்பிகை",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Bala.jpeg",
+      "category": "பாலாம்பிகை"
+    },
+    {
+      "name": "காமாட்சி",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/KanchiKamakshiAmman.jpeg",
+      "category": "காமாட்சி"
+    },
+    {
+      "name": "மீனாட்சி",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Meenatchi.jpeg",
+      "category": "மீனாட்சி"
+    },
+    {
+      "name": "முருகப்பெருமான்",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Skanda.jpeg",
+      "category": "முருகப்பெருமான்"
+    },
+    {
+      "name": "விசாலாட்சி",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Vishalakshi.jpeg",
+      "category": "விசாலாட்சி"
+    },
+    {
+      "name": "சிவன்",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Shiva.jpeg",
+      "category": "சிவன்"
+    },
+    {
+      "name": "ஆஞ்சநேயர்",
+      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Hanuman.jpeg",
+      "category": "ஆஞ்சநேயர்"
     }
   ]
 }
