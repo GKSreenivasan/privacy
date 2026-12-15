@@ -217,6 +217,12 @@
       "bgColor": "#FF9C2A1A",
       "filePath": "Service.json",
       "navKey": "WallpaperCollections"
+    },
+    {
+      "title": "பஞ்சாக்ஷர\nமந்திரங்கள்",
+      "bgColor": "#FF5A3A7A",
+      "filePath": "Mantra/MantraService.json",
+      "navKey": "MantraContent"
     }
   ]
 }

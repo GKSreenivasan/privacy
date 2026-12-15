@@ -1,0 +1,369 @@
+{
+  "title": "பஞ்சாக்ஷர மந்திரங்கள்",
+  "description": "அகத்தியர் கூறும் பீஜ மந்திரங்களும் அவற்றின் பலன்களும்!",
+  "key": "மந்திரங்கள்",
+  "image": "",
+  "categoryList": [
+    "முழுவதும்",
+    "தத்புருஷம்",
+    "அகோரம்",
+    "வாமதேவம்"
+  ],
+  "mantraList": [
+    {
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "நங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "விரும்பிய புத்திர பாக்கியம் கிடைக்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "அங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "இயல்பாகத் தேக நோய் தீரும்"
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "வங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "யோகசித்தி காணலாகும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "உங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ஆயுள் விருத்தி"
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஓம்-அங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ஐம்பூதங்களின் மேல் கட்டுப்பாடு உண்டாகும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "கிலி-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "உலக வசியம் உண்டாகும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஹிரீம்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "நினைத்தது நடக்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஐ-உம்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "புத்தி, வித்தை நல்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "கிலி-உம்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "பிறப்பின்மை நல்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "அமுதம் கிடைக்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "நமசிவய-உங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "நாட்டிலுள்ள வியாதிகள், சுரம் தீரும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "நமசிவய-சிங்-வங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "அறுபத்துநான்கு பிறவிகள் தீரும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "நமசிவய-வங்",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "வெற்றி கிடைக்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "சவ்-உம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "சந்தானம் உண்டாகும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "சிங்-றீம் (சிவய)",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "வேதாந்த ஞானி ஆவர்"
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "உங்-றீம்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "மோட்சம் கிட்டும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "அங்-நங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "தேக சித்தி உண்டாகும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "அவ்-உம்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "கயிலை வாழ் குருவைக் காணலாம்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஓம்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "இறப்பை வெல்லலாம்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "லங்-றீ-றீ-உங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "தானியங்கள் கொழிக்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "நமசிவய ஓம்",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "வாணிபம் செழிக்கும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஓம்-அங்-உங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "சாத்விக குணம் உண்டாகும்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஓம்-ஸ்ரீ-உம்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "தனவான்கள் வசியமாவர்."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "உங்-ஓம்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "சிரசின் ரோகம் நிற்கும் (தலைவலி)."
+    },{
+      "category": "தத்புருஷம்",
+      "title": "",
+      "body": "ஓம்-அங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "நெருப்பினில் பிரவேசிக்கலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "துங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "எதிரியின் நண்பர்களுக்குள் பகை உண்டாகும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-கங்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "சக்தி அருள் உண்டாகும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-சிங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ஸ்தம்பனம் (நிலைகுத்தல்) என்கிற சித்தி உண்டாகும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-பங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "பேசாத பிரம்ம அக்ஷரம் அறியப்படும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-யங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "சங்கடங்கள் தீரும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-மாங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "வருணன் மூலம் ஐஸ்வர்யம் உண்டாகும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-மங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "கடல்களை வற்றச் செய்யும் ஆற்றல் உண்டாகும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "கெங்-ஓம்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "யாவரும் வசியமாவர்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-மங்-யங்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "விஷங்கள் பறந்தோடும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "அங்-ரங்-ஓம் சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "கடலைத் தாண்டி வானத்தில் பறக்கலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-அங்-சிங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "சுவர்க்க கன்னியரைக் காணலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-வங்-சிங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "முக்குணத்தை வெல்லலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஹிரீம் நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "விஷம் முறியும்; காணாத காட்சி காணலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஐ-உம்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "நான்கு வேதங்களையும் ஆறு சாத்திரங்களையும் அறியலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "வங்-சிங்-ஓம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "தேவர்கள் தரிசனம் கிடைக்கும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "சங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "விஷத்தால் இறந்தவரை எழுப்பலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-துங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ஆக்கல், காத்தல், அழித்தல் ஆகியவை செய்யலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஹீ-வம்-ஹிரிம்-ஓம்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "பெரிய நிலப்பரப்புக்கு அதிபனாவான்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "சிங்-நமசிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "தென்னை மரத்தை வளைக்கலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "வங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "மழையில் நனையாமல் செல்லலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "சிவய-ஓம்-ஸ்ரீயும்",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "மழையை நிறுத்தலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "கிலி-உம்-சிவ",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ஆற்றில் வெள்ளம் பெருக்கெடுத்து ஓடும்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "ஓம்-கங்-சிவ்-உம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "கடலின் மேல் ஓடலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "சங்-யவ்-சிமந",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ஓடும் நீரை நிறுத்தி அதன்மேல் நடக்கலாம்."
+    },{
+      "category": "அகோரம்",
+      "title": "",
+      "body": "மங்-நங்-சிங்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "பிசாசுகளையும் ராட்சஸர்களையும் அடக்கலாம்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "ஓம்-புரோம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "அமுதத்தைச் சுவைக்கலாம்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "ஓம்-ஐ-உம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "மோனத்தில் இருக்கும் முனிவர்களைத் தரிசிக்கலாம்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "ஐ-உம்-ஸ்ரீ-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "ககன விமானம் கண்முன் தோன்றுதல்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "உங்-தெங்-ஓம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "பஞ்சதரு வந்து பலன் தரும்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "கங்-உங்-கிங்-நசி-ஓம்",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "காமதேனு வந்து பலன் தரும்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "சங்-சிவய-நம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "தேவர் அரங்கம் கண்முன் தோன்றும்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "மங்-சிவ-ஓம்-நம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "இச்சா சக்தி முன் தோன்றி அபயம் அளிப்பாள்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "ஸ்ரீ-உம்-சிவய",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "விஷ்ணு அபயமளிப்பார்."
+    },{
+      "category": "வாமதேவம்",
+      "title": "",
+      "body": "சங்-ஸ்ரீ-உம்-அங்-சிவயநம",
+      "image": "https://gksreenivasan.github.io/privacy/VersesApp/Image/om.png",
+      "benefits": "கயிலைவளநாதர் முன் தோன்றுவார்."
+    }
+  ]
+}
